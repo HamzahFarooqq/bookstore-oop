@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>BookSaw - Free Book Store HTML CSS Template</title>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="author" content="">
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+
+	<link rel="stylesheet" type="text/css" href="css/normalize.css">
+	<link rel="stylesheet" type="text/css" href="icomoon/icomoon.css">
+	<link rel="stylesheet" type="text/css" href="css/vendor.css">
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#header" tabindex="0">
+
+	<div id="header-wrap">
+		<div class="top-content">
+			<div class="container-fluid">
+				<div class="row">
+					<div class="col-md-6">
+						
+					</div>
+					<div class="col-md-6">
+						<div class="right-element">							
+
+							<div class="action-menu">
+
+								<div class="search-bar">
+									<a href="#" class="search-button search-toggle" data-selector="#header-wrap">
+										<i class="icon icon-search"></i>
+									</a>
+									<form role="search" method="get" class="search-box">
+										<input class="search-field text search-input" placeholder="Search"
+											type="search" id="search">
+									</form>
+								</div>
+							</div>
+
+						</div><!--top-right-->
+					</div>
+
+				</div>
+			</div>
+		</div><!--top-content-->
+
+		<header id="header">
+			<div class="container-fluid">
+				<div class="row">
+
+					<div class="col-md-2">
+						<div class="main-logo">
+							<a href="index.html"><img src="images/main-logo.png" alt="logo"></a>
+						</div>
+
+					</div>
+
+					<div class="col-md-10">
+
+						<nav id="navbar">
+							<div class="main-menu stellarnav">
+								<ul class="menu-list">
+									<li class="menu-item active"><a href="#featured-books">Home</a></li>
+									<li class="menu-item active"><a href="#buy-section">Buy Book</a></li>
+									<li class="menu-item active"><a href="#add-section">Add Book</a></li>
+									<li class="menu-item active"><a href="#best-section">Best Selling</a></li>
+
+									
+								</ul>
+
+								<div class="hamburger">
+									<span class="bar"></span>
+									<span class="bar"></span>
+									<span class="bar"></span>
+								</div>
+
+							</div>
+						</nav>
+
+					</div>
+
+				</div>
+			</div>
+		</header>
+
+	</div>
+	<!--header-wrap-->
+
+	
+
+	
+	<!-- feature book  -->
+	<section id="featured-books" class="py-5">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+
+					<div class="section-header align-center">						
+						<h2 class="section-title">Featured Books</h2>
+					</div>
+
+					<div class="product-list" data-aos="fade-up">
+						<div class="row">
+							<div class="col-md-12">
+
+								<table class="table table-bordered">
+									<thead>
+										<tr>
+											<th>ID</th>
+											<th>Book</th>
+											<th>Author</th>
+											<th>Price</th>
+											<th>Stock</th>
+											<th>Sold</th>
+											<th>Action</th>
+										</tr>
+									</thead>
+
+									<tbody id="book-container">
+									</tbody>
+								</table>
+																			
+
+							</div>							
+						</div>
+					</div>
+
+
+				</div><!--inner-content-->
+			</div>
+
+
+			
+			<!-- add book  -->
+			<section id="add-section">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-12">
+							<h1>Add Book</h1>
+							<form action="" id="book-form">
+								<!-- <div>
+									<label>ID</label>
+									<input type="number" id="id">
+								</div> -->
+								<div>
+									<label>Title</label>
+									<input type="text" id="title">
+								</div>
+								<div>
+									<label>Author</label>
+									<input type="text" id="author">
+								</div>
+								<div>
+									<label>Price</label>
+									<input type="number" id="price">
+								</div>
+								<div>
+									<label>Stock</label>
+									<input type="number" id="stock">
+								</div>
+
+								<button type="submit" id="submit" class="add-book-btn">submit</button>
+							</form>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- buy book -->
+			<section id="buy-section">
+				<div class="container">
+					<div class="row">
+						<h1>Buy Book</h1>
+						<form action="" id="buy-book-form">
+							<div>
+								<label>Book Title</label>
+								<select name="book" id="book-title">
+									<option value="">ara wrw</option>
+									<option value="">ara</option>
+								</select>
+							</div>
+							<div>
+								<label>Quantity</label>
+								<input type="number" id="quantity" name="quantity">
+							</div>
+							<div>
+								<input type="submit" id="buy-btn" value="Buy">
+							</div>
+						</form>
+
+					</div>
+				</div>
+			</section>
+			
+			<!-- best seller  -->
+			<section id="best-section">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-12">
+							<h1 style="text-align: center;">Best Selling</h1>
+							<table class="table table-bordered">
+									<thead>
+										<tr>
+											<th>ID</th>
+											<th>Book</th>
+											<th>Author</th>
+											<th>Price</th>
+											<th>Stock</th>
+											<th>Sold</th>											
+										</tr>
+									</thead>
+
+									<tbody id="selling-container">
+									</tbody>
+									
+								</table>
+						</div>
+					</div>
+				</div>
+			</section>
+
+		</div>
+	</section>
+
+	
+
+	
+
+	<div id="footer-bottom">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+
+					<div class="copyright">
+						<div class="row">
+
+							<div class="col-md-6">
+								<p>© 2022 All rights reserved. Free HTML Template by <a
+										href="https://www.templatesjungle.com/" target="_blank">TemplatesJungle</a></p>
+							</div>
+
+							<div class="col-md-6">
+								<div class="social-links align-right">
+									<ul>
+										<li>
+											<a href="#"><i class="icon icon-facebook"></i></a>
+										</li>
+										<li>
+											<a href="#"><i class="icon icon-twitter"></i></a>
+										</li>
+										<li>
+											<a href="#"><i class="icon icon-youtube-play"></i></a>
+										</li>
+										<li>
+											<a href="#"><i class="icon icon-behance-square"></i></a>
+										</li>
+									</ul>
+								</div>
+							</div>
+
+						</div>
+					</div><!--grid-->
+
+				</div><!--footer-bottom-content-->
+			</div>
+		</div>
+	</div>
+
+	<script src="js/jquery-1.11.0.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm"
+		crossorigin="anonymous"></script>
+	<script src="js/plugins.js"></script>
+	<script src="js/script.js"></script>
+	<script src="js/myscript.js"></script>
+
+</body>
+
+</html>
+
+
+<!-- <div id="book-container"></div> -->
